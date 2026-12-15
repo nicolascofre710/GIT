@@ -26,3 +26,11 @@ git push
 ## Autor
 
 Nicolás Cofré Aprendiz
+
+Esta es una nueva linea que altera el REadme.md
+
+Segunda edicion sin guardar
+
+:. :. :. :. 
+
+Prueba para revertir
