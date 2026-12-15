@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación · Nicolás Cofré</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+      color: #1e293b;
+    }
+
+    .tarjeta {
+      width: 100%;
+      max-width: 460px;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 40px 36px;
+      box-shadow: 0 10px 30px rgba(30, 41, 59, 0.08);
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    h1 span { color: #4f46e5; }
+
+    .subtitulo {
+      color: #64748b;
+      margin-bottom: 28px;
+    }
+
+    ul { list-style: none; }
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      background: #f1f5f9;
+      font-weight: 500;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    li:hover {
+      transform: translateX(4px);
+      background: #e0e7ff;
+    }
+
+    li::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #4f46e5;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="tarjeta">
+    <h1>Hola, soy <span>Nicolás Cofré</span></h1>
+    <p class="subtitulo">Estas son tres cosas que estoy aprendiendo:</p>
+    <ul>
+      <li>Git</li>
+      <li>GitHub</li>
+      <li>Claude Code</li>
+    </ul>
+  </main>
+</body>
+</html>

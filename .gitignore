@@ -1,0 +1,14 @@
+# Archivos del sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configuración local de VS Code
+.vscode/
+
+# Configuración local de Claude Code
+.claude/settings.local.json
+
+# Archivos temporales y registros
+*.tmp
+*.log
