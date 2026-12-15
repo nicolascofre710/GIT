@@ -26,3 +26,5 @@ git push
 ## Autor
 
 Nicolás Cofré Aprendiz
+
+Cambio hecho desde la copia clonada.
