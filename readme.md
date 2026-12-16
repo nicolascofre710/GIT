@@ -1,5 +1,5 @@
  HEAD
-# MI PRIMER PROYECTO CON GIT PRUEBA DE RESOLUCION DE CONFLICTOS. 
+# MI PRIMER PROYECTO CON GIT
 
 Proyecto de práctica para aprender a usar **Git**, **GitHub** y **Visual Studio Code**: guardar cambios, llevar un historial de versiones y subirlos a un repositorio remoto.
 
