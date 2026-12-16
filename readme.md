@@ -1,4 +1,4 @@
-# Mi primer proyecto con Git
+# Mi primer proyecto con Git (versión desde GIT-clonado)
 
 Proyecto de práctica para aprender a usar **Git**, **GitHub** y **Visual Studio Code**: guardar cambios, llevar un historial de versiones y subirlos a un repositorio remoto.
 
