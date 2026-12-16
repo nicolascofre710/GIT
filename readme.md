@@ -1,4 +1,5 @@
-# Mi primer proyecto con Git (versión desde carpeta original)
+ HEAD
+# MI PRIMER PROYECTO CON GIT PRUEBA DE RESOLUCION DE CONFLICTOS. 
 
 Proyecto de práctica para aprender a usar **Git**, **GitHub** y **Visual Studio Code**: guardar cambios, llevar un historial de versiones y subirlos a un repositorio remoto.
 
